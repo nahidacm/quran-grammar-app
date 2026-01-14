@@ -1,0 +1,49 @@
+{
+  "surahNo": 1,
+  "name": "ٱلْفَاتِحَةُ",
+  "ayahs": [
+    {
+      "ayahNo": 1,
+      "text": "بِسْمِ ٱللّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "words": [
+        {
+          "arabic": "بِسْمِ",
+          "meaningBn": "নামে",
+          "root": "س م و",
+          "pos": "اسم",
+          "number": "مفرد",
+          "gender": "مذكر",
+          "definiteness": "نكرة",
+          "i3rab": {
+            "id": "majrur",
+            "label": "مجرور"
+          },
+          "nahwPosition": {
+            "id": "mudaf",
+            "label": "مضاف"
+          },
+          "jarrReason": {
+            "id": "harfJar",
+            "label": "حرف جر"
+          },
+          "jarrSign": {
+            "id": "kasra",
+            "label": "كسرة ظاهرة"
+          }
+        }
+      ],
+      "tree": [
+        {
+          "title": "جار ومجرور",
+          "key": "1",
+          "children": [
+            {
+              "title": "بِسْمِ (اسم مجرور)",
+              "key": "1-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
